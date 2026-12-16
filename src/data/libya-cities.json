@@ -1,0 +1,217 @@
+{
+  "generatedAt": "2026-12-11T23:06:09.914Z",
+  "source": "OpenStreetMap / Nominatim",
+  "attribution": "بيانات المواقع © مساهمو OpenStreetMap، متاحة تحت رخصة ODbL 1.0 — www.openstreetmap.org/copyright",
+  "cities": [
+    {
+      "id": "tripoli",
+      "name": "طرابلس",
+      "latitude": 32.8967,
+      "longitude": 13.1778
+    },
+    {
+      "id": "benghazi",
+      "name": "بنغازي",
+      "latitude": 32.12,
+      "longitude": 20.0812
+    },
+    {
+      "id": "misrata",
+      "name": "مصراتة",
+      "latitude": 32.3746,
+      "longitude": 15.0906
+    },
+    {
+      "id": "zawiya",
+      "name": "الزاوية",
+      "latitude": 32.7597,
+      "longitude": 12.7356
+    },
+    {
+      "id": "zliten",
+      "name": "زليتن",
+      "latitude": 32.4676,
+      "longitude": 14.5656
+    },
+    {
+      "id": "khoms",
+      "name": "الخمس",
+      "latitude": 32.6522,
+      "longitude": 14.268
+    },
+    {
+      "id": "sabratha",
+      "name": "صبراتة",
+      "latitude": 32.7885,
+      "longitude": 12.4913
+    },
+    {
+      "id": "ajaylat",
+      "name": "العجيلات",
+      "latitude": 32.7757,
+      "longitude": 12.4313
+    },
+    {
+      "id": "zuwara",
+      "name": "زوارة",
+      "latitude": 32.9328,
+      "longitude": 12.0806
+    },
+    {
+      "id": "gharyan",
+      "name": "غريان",
+      "latitude": 32.1716,
+      "longitude": 13.0211
+    },
+    {
+      "id": "tarhuna",
+      "name": "ترهونة",
+      "latitude": 32.4346,
+      "longitude": 13.6351
+    },
+    {
+      "id": "bani-walid",
+      "name": "بني وليد",
+      "latitude": 31.76,
+      "longitude": 14.0173
+    },
+    {
+      "id": "msallata",
+      "name": "مسلاتة",
+      "latitude": 32.6167,
+      "longitude": 14
+    },
+    {
+      "id": "yafran",
+      "name": "يفرن",
+      "latitude": 32.0633,
+      "longitude": 12.5271
+    },
+    {
+      "id": "mizda",
+      "name": "مزدة",
+      "latitude": 31.4495,
+      "longitude": 12.9821
+    },
+    {
+      "id": "bayda",
+      "name": "البيضاء",
+      "latitude": 32.761,
+      "longitude": 21.7577
+    },
+    {
+      "id": "marj",
+      "name": "المرج",
+      "latitude": 31.9109,
+      "longitude": 21.1478
+    },
+    {
+      "id": "shahat",
+      "name": "شحات",
+      "latitude": 32.8082,
+      "longitude": 21.8697
+    },
+    {
+      "id": "derna",
+      "name": "درنة",
+      "latitude": 32.7594,
+      "longitude": 22.6383
+    },
+    {
+      "id": "tobruk",
+      "name": "طبرق",
+      "latitude": 32.0774,
+      "longitude": 23.96
+    },
+    {
+      "id": "qubba",
+      "name": "القبة",
+      "latitude": 32.7631,
+      "longitude": 22.2418
+    },
+    {
+      "id": "ajdabiya",
+      "name": "أجدابيا",
+      "latitude": 30.755,
+      "longitude": 20.2234
+    },
+    {
+      "id": "brega",
+      "name": "البريقة",
+      "latitude": 30.4073,
+      "longitude": 19.5788
+    },
+    {
+      "id": "jalu",
+      "name": "جالو",
+      "latitude": 29.0331,
+      "longitude": 21.5482
+    },
+    {
+      "id": "kufra",
+      "name": "الكفرة",
+      "latitude": 24.1985,
+      "longitude": 23.2939
+    },
+    {
+      "id": "sirte",
+      "name": "سرت",
+      "latitude": 31.206,
+      "longitude": 16.5836
+    },
+    {
+      "id": "hun",
+      "name": "هون",
+      "latitude": 29.1246,
+      "longitude": 15.9403
+    },
+    {
+      "id": "waddan",
+      "name": "ودان",
+      "latitude": 29.1614,
+      "longitude": 16.1413
+    },
+    {
+      "id": "sabha",
+      "name": "سبها",
+      "latitude": 27.0365,
+      "longitude": 14.429
+    },
+    {
+      "id": "brak",
+      "name": "براك الشاطئ",
+      "latitude": 27.5516,
+      "longitude": 14.2721
+    },
+    {
+      "id": "murzuq",
+      "name": "مرزق",
+      "latitude": 24.5351,
+      "longitude": 15.2592
+    },
+    {
+      "id": "ubari",
+      "name": "أوباري",
+      "latitude": 26.5909,
+      "longitude": 12.7696
+    },
+    {
+      "id": "ghat",
+      "name": "غات",
+      "latitude": 26.0198,
+      "longitude": 10.434
+    },
+    {
+      "id": "ghadames",
+      "name": "غدامس",
+      "latitude": 30.1258,
+      "longitude": 9.4901
+    },
+    {
+      "id": "nalut",
+      "name": "نالوت",
+      "latitude": 30.6131,
+      "longitude": 10.671
+    }
+  ]
+}

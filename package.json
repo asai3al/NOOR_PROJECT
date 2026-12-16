@@ -1,0 +1,37 @@
+{
+  "name": "nur-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "description": "منصة نور — القرآن الكريم، الحديث النبوي، التقويم الهجري، مواقيت الصلاة، وبث الحرمين",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "data:cities": "node scripts/fetch-libya-cities.mjs",
+    "data:hadith": "node scripts/build-hadith-pool.mjs",
+    "data:verses": "node scripts/build-daily-verses.mjs",
+    "data:all": "npm run data:cities && npm run data:verses && npm run data:hadith",
+    "verify:sources": "node scripts/verify-sources.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.9.2",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}

@@ -1,0 +1,27 @@
+# تبعيات ومخرجات البناء (كبيرة ولا تُرفع)
+node_modules/
+.next/
+out/
+build/
+dist/
+.turbo/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+# أسرار وبيئات محلية
+.env*
+!.env.example
+
+# سجلات وتغطية اختبارات
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+
+# ملفات نظام ومحررات
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
